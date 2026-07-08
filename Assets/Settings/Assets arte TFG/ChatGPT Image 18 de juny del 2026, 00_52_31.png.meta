@@ -1,0 +1,667 @@
+fileFormatVersion: 2
+guid: 7bf3423a499473945ace7e64f50a5192
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8311364754554786548
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_0
+  - first:
+      213: 1880626508385096920
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_1
+  - first:
+      213: -4616005014688815593
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_2
+  - first:
+      213: -8977050571011330553
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_3
+  - first:
+      213: 559216481291696769
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_4
+  - first:
+      213: -6854160200054459049
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_5
+  - first:
+      213: 6567558571279889921
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_6
+  - first:
+      213: -4225621025898328598
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_7
+  - first:
+      213: 491778702658680149
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_8
+  - first:
+      213: 600785950338789107
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_9
+  - first:
+      213: -8924229345084501616
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_10
+  - first:
+      213: 154934349662554458
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_11
+  - first:
+      213: 3813024263693728303
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_12
+  - first:
+      213: -4060303757378383214
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_13
+  - first:
+      213: 3770208857228106494
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_14
+  - first:
+      213: -2434133485480411949
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_15
+  - first:
+      213: 5151999667776101223
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_16
+  - first:
+      213: -4048684587807507741
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_17
+  - first:
+      213: -8543720520717329130
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_18
+  - first:
+      213: -4979982238734325121
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_19
+  - first:
+      213: -6841675786679791140
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_20
+  - first:
+      213: 8159772115819306346
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_21
+  - first:
+      213: 6918847532894196027
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_22
+  - first:
+      213: 4286208435826195189
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_23
+  - first:
+      213: 5398365960642909190
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_24
+  - first:
+      213: 2901407495230571300
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_25
+  - first:
+      213: 1777175530255356603
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_26
+  - first:
+      213: 7333261963061397425
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_27
+  - first:
+      213: 1813611151503064488
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_28
+  - first:
+      213: -4351149561733053133
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_29
+  - first:
+      213: 2877232047657329366
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_30
+  - first:
+      213: 968576950465929261
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_31
+  - first:
+      213: -4686343609818322980
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_32
+  - first:
+      213: 5049859926726101176
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_33
+  - first:
+      213: -3785725887574949546
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_34
+  - first:
+      213: 4336893161864556208
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_35
+  - first:
+      213: -7687336255818048123
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_36
+  - first:
+      213: -5047388843604691824
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_37
+  - first:
+      213: -825174094600940916
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_38
+  - first:
+      213: 8681734270583045225
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_39
+  - first:
+      213: 4721036628395968538
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_40
+  - first:
+      213: 6259607333780599446
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_41
+  - first:
+      213: 1670375412436239338
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_42
+  - first:
+      213: 3702986741701264988
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_43
+  - first:
+      213: 3042148719725213212
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_44
+  - first:
+      213: 5197132469222048
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_45
+  - first:
+      213: 6657977047459473857
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_46
+  - first:
+      213: 6876917401895844101
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_47
+  - first:
+      213: 1299773501730321112
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_48
+  - first:
+      213: -8483742042880659637
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_49
+  - first:
+      213: -5734024915082410586
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_50
+  - first:
+      213: 2988899157403675547
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_51
+  - first:
+      213: 5596597796718489910
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_52
+  - first:
+      213: -5192587310860232072
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_53
+  - first:
+      213: -3859062183427175524
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_54
+  - first:
+      213: -8505370486026723415
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_55
+  - first:
+      213: 5992448793808455851
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_56
+  - first:
+      213: 6128508612608552067
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_57
+  - first:
+      213: 438260881476571534
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_58
+  - first:
+      213: 7921958679589277279
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_59
+  - first:
+      213: 8502837590401322560
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_60
+  - first:
+      213: -2771152740670653538
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_61
+  - first:
+      213: -3014438103636298497
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_62
+  - first:
+      213: 7119392080171878662
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_63
+  - first:
+      213: -6911711413819435017
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_64
+  - first:
+      213: -7326793605778203413
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_65
+  - first:
+      213: 2326552991072758391
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_66
+  - first:
+      213: -8045361491034749337
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_67
+  - first:
+      213: -514329391696217010
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_68
+  - first:
+      213: 5207010220158852468
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_69
+  - first:
+      213: -2178088219191850652
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_70
+  - first:
+      213: -4182533864121422961
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_71
+  - first:
+      213: 4335106915161658022
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_72
+  - first:
+      213: 1855795262793549582
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_73
+  - first:
+      213: 37370231954170024
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_74
+  - first:
+      213: 7970502355895453283
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_75
+  - first:
+      213: 2883782347773115347
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_76
+  - first:
+      213: 8977373966108065984
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_77
+  - first:
+      213: 7460058449601424691
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_78
+  - first:
+      213: -7861946677679127325
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_79
+  - first:
+      213: -3395599257052060792
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_80
+  - first:
+      213: -1113087806377949796
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_81
+  - first:
+      213: 5355410550445566882
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_82
+  - first:
+      213: -7993721527475544340
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_83
+  - first:
+      213: 1663061434926667951
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_84
+  - first:
+      213: 2022595941449932602
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_85
+  - first:
+      213: -5920194962998776665
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_86
+  - first:
+      213: 8424592392084422280
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_87
+  - first:
+      213: 5512637287410077493
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_88
+  - first:
+      213: 3362204933114933311
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_89
+  - first:
+      213: 8855479940119724698
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_90
+  - first:
+      213: -978471740944705786
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_91
+  - first:
+      213: 5150769438716768909
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_92
+  - first:
+      213: -7055601225917422733
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_93
+  - first:
+      213: -237493557326716911
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_94
+  - first:
+      213: 1128997054160508873
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_95
+  - first:
+      213: -4117959737315584794
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_96
+  - first:
+      213: -1051670013475660521
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_97
+  - first:
+      213: 5019325847643387309
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_98
+  - first:
+      213: 7627952067010478753
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_99
+  - first:
+      213: -6358486990903995369
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_100
+  - first:
+      213: -1365759441392395631
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_101
+  - first:
+      213: 4466463898756422485
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_102
+  - first:
+      213: 6751738816270659328
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_103
+  - first:
+      213: 6634092225376642856
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_104
+  - first:
+      213: -4478988129933136572
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_105
+  - first:
+      213: 2166487755228134346
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_106
+  - first:
+      213: 4249722719252317664
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_107
+  - first:
+      213: -6951150880786059924
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_108
+  - first:
+      213: -6633249646821355043
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_109
+  - first:
+      213: -5615087351596388516
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_110
+  - first:
+      213: -1553958446938186086
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_111
+  - first:
+      213: -2690046657216800598
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_112
+  - first:
+      213: 8054746371133517811
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_113
+  - first:
+      213: -2422360679593302004
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_114
+  - first:
+      213: -1703009958163243308
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_115
+  - first:
+      213: -8962313556706244686
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_116
+  - first:
+      213: 1440257649955299847
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_117
+  - first:
+      213: -8907772932461189570
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_118
+  - first:
+      213: -6629289649801340127
+    second: ChatGPT Image 18 de juny del 2026, 00_52_31_119
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ChatGPT Image 18 de juny del 2026, 00_52_31_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 687
+        width: 263
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f290f17536e75370800000000000000
+      internalID: 8311364754554786548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT Image 18 de juny del 2026, 00_52_31_2
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 635
+        width: 327
+        height: 351
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7162d0255e7a0ffb0800000000000000
+      internalID: -4616005014688815593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT Image 18 de juny del 2026, 00_52_31_3
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 628
+        width: 404
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ee620711c1b6380800000000000000
+      internalID: -8977050571011330553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT Image 18 de juny del 2026, 00_52_31_4
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 640
+        width: 340
+        height: 343
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a7fe74d6cb2c700800000000000000
+      internalID: 559216481291696769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT Image 18 de juny del 2026, 00_52_31_10
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 292
+        width: 349
+        height: 324
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0911f1871b4c62480800000000000000
+      internalID: -8924229345084501616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT Image 18 de juny del 2026, 00_52_31_19
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 305
+        width: 300
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a6c78f98c83eab0800000000000000
+      internalID: -4979982238734325121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT Image 18 de juny del 2026, 00_52_31_35
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 318
+        width: 321
+        height: 280
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bee1c55a5dbf2c30800000000000000
+      internalID: 4336893161864556208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT Image 18 de juny del 2026, 00_52_31_47
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 314
+        width: 302
+        height: 286
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50934b901f7bf6f50800000000000000
+      internalID: 6876917401895844101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3f55bcd6f5a2e6d4f93adeda9db4e257
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChatGPT Image 18 de juny del 2026, 00_52_31_1: 1009688847
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
